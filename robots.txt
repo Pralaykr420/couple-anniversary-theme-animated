@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://couple-anniversary-theme-animated.vercel.app/sitemap.xml
