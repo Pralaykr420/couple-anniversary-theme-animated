@@ -2156,7 +2156,7 @@ function spotMove(e){
     setTimeout(()=>AudioFX.stopDhak(),2600);
   }
 }
-spotStage.addEventListener("pointerdown",e=>{AudioFX.ensure();spotStage.setPointerCapture(e.pointerId);spotMove(e);});
+spotStage.addEventListener("pointerdown",e=>{if(e.target.closest&&e.target.closest(".heart-find"))return;AudioFX.ensure();spotStage.setPointerCapture(e.pointerId);spotMove(e);});
 spotStage.addEventListener("pointermove",e=>{if(e.buttons||e.pointerType==="touch")spotMove(e);});
 function spotTargetHit(){
   const t=$("#spotArjun").getBoundingClientRect();
