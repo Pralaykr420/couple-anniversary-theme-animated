@@ -1,5 +1,20 @@
 <div align="center">
 
+<img src="https://couple-anniversary-theme-animated.vercel.app/api/og" alt="14 FEBRUARY — interactive anniversary website banner" width="100%" />
+
+<br/><br/>
+
+[![GitHub stars](https://img.shields.io/github/stars/Pralaykr420/couple-anniversary-theme-animated?style=for-the-badge&color=f2b04e)](https://github.com/Pralaykr420/couple-anniversary-theme-animated/stargazers)
+[![GitHub forks](https://img.shields.io/github/forks/Pralaykr420/couple-anniversary-theme-animated?style=for-the-badge&color=e2607a)](https://github.com/Pralaykr420/couple-anniversary-theme-animated/network/members)
+[![Last commit](https://img.shields.io/github/last-commit/Pralaykr420/couple-anniversary-theme-animated?style=for-the-badge&color=1f7a72)](https://github.com/Pralaykr420/couple-anniversary-theme-animated/commits/main)
+[![Repo size](https://img.shields.io/github/repo-size/Pralaykr420/couple-anniversary-theme-animated?style=for-the-badge&color=23204d)](https://github.com/Pralaykr420/couple-anniversary-theme-animated)
+[![Status](https://img.shields.io/badge/status-live-brightgreen?style=for-the-badge)](#)
+[![Made with love](https://img.shields.io/badge/made_with-❤️_and_JavaScript-e2607a?style=for-the-badge)](#)
+
+</div>
+
+<div align="center">
+
 # 🎬 14 FEBRUARY
 
 ### *One date, one town, and a hundred little moments.* 💛
@@ -56,6 +71,16 @@ Every scene asks you to *do* something — scratch a card, press a shutter, answ
 | 12 | 🎆 **Five Years** | Memory orbs, a letter, and a reply you can send back |
 
 ---
+
+## 🏆 Why this project stands out
+
+| 💡 Idea | 🎬 Execution |
+|---|---|
+| A love story you **play**, not scroll | 12 scenes, each gated by a meaningful touch interaction |
+| Zero-framework engineering | Hand-written HTML/CSS/JS, canvas scratch cards, parallax, particles |
+| Sound without audio files | Full soundtrack + SFX synthesised live with the Web Audio API |
+| Share-ready by design | Generated Open Graph card, SEO meta, JSON-LD, sitemap |
+| Privacy-first demo | Fictional couple, AI-generated imagery — no real photos anywhere |
 
 ## ✨ Features
 
@@ -125,6 +150,22 @@ If you deploy under a different domain, update the canonical / Open Graph URLs i
 
 ---
 
+## 🧭 Architecture Notes
+
+- **Single-page film engine** — scene state machine with progress tracking, chapter select after first completion, hidden-heart collectibles and a secret 13th page.
+- **Interaction layer** — pointer events unified for touch/mouse: hold-to-rewind, drag sliders, canvas scratch-to-reveal, spotlight pan, camera shutter, call simulation.
+- **Audio engine** — WebAudio graph with master limiter, scene crossfades and per-scene ambience; starts on first tap, single mute control.
+- **Asset strategy** — AI artwork embedded as deduplicated base64 data URIs, split across `imgdata-*.js` chunks with idle-time warm-up and Save-Data awareness.
+- **Responsive shell** — `100dvh` flex layout, safe-area insets, short-screen breakpoints, desktop phone-frame stage.
+
+## 🗺️ Roadmap
+
+- [ ] Custom-domain support guide
+- [ ] Theme customiser (names, dates, colours) via config object
+- [ ] More scene templates (birthday, proposal, long-distance)
+- [ ] PWA install + offline mode
+- [ ] Multi-language story packs
+
 ## 🎨 Make It Yours
 
 This project is a **theme demo**: swap the names, dates, town, dialogue and artwork in `index.html`, replace the images in the `imgdata-*.js` files with your own (keeping the same `img-*.jpg` / `img-*.webp` keys), update the preview card in `api/og.js`, and you have your own anniversary film. 💐
@@ -137,5 +178,15 @@ This project is a **theme demo**: swap the names, dates, town, dialogue and artw
 *One borrowed sketchbook, one small town, and a hundred little moments.*
 
 [▶ Live demo](https://couple-anniversary-theme-animated.vercel.app/) · [💻 Source](https://github.com/Pralaykr420/couple-anniversary-theme-animated)
+
+---
+
+### 👨‍💻 Author
+
+**Pralay Kumar Mahata** — [@Pralaykr420](https://github.com/Pralaykr420)
+
+*Designed, written and built as an interactive anniversary web-film theme demo. If this project made you smile, a ⭐ on the repo means a lot!*
+
+<sub>Keywords: interactive anniversary website · animated love story · couple anniversary theme · Valentine interactive website · romantic web experience · anniversary gift idea</sub>
 
 </div>
